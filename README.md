@@ -1,4 +1,3 @@
-# PalmHaus Real Estate, Miami demo website
+# Metropolitan Asset Demo Website
 
-Demo one page website built by Habtech for PalmHaus Real Estate, Miami.
-Static site, open index.html. Demo preview only, not the live website.
+One page demo preview built by Habtech. Not the live website.
