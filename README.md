@@ -1,3 +1,3 @@
-# EddieBest Luxe Hair Demo Website
+# Nature's Pick Tea Bar Demo Website
 
-One page demo preview built for EddieBest Luxe Hair and Salon (Apo, Abuja) by Habtech. Not the live website.
+One page demo preview built for Nature's Pick Tea Bar (Amamoley, Accra) by Habtech. Not the live website.
