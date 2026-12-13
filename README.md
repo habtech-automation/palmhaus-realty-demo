@@ -1,3 +1,3 @@
-# Nature's Pick Tea Bar Demo Website
+# White Melon Restaurant & Cafe Demo Website
 
-One page demo preview built for Nature's Pick Tea Bar (Amamoley, Accra) by Habtech. Not the live website.
+One page demo preview built for White Melon Restaurant & Cafe (Oyarifa, Accra) by Habtech. Not the live website.
